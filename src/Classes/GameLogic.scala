@@ -70,7 +70,7 @@ class GameLogic(val disp: Display, val grid: Grid) {
     initCoord = grid.findPlace()
     snake.reset(initCoord._1, initCoord._2, random(1, 4), 2)
     inputNextDirection = snake.direction
-    SnakeFile.writeFile("src/Levels", "last_level", grid.saveGrid()) //sauvegarde le niveau
+    SnakeFile.writeFile("src/Levels", "last_level", grid.saveGrid()) //sauvegarder le niveau
     grid.printGrid
 
   }
